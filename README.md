@@ -1,5 +1,7 @@
 # Research Taste Builder
 
+Encourage yourself to think while reading papers, instead of accepting GPT summaries only.
+
 Research Taste Builder is a Codex skill for practicing paper reading as an interactive research habit. It helps a PhD student read papers, answer short coaching questions, score demonstrated research moves, remember papers hierarchically, and build a personal research profile over time.
 
 The skill is designed around one idea: research taste should be practiced, not treated as a mysterious personality trait.
