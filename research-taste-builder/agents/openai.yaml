@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Taste Builder"
+  short_description: "Practice and score research taste while reading papers."
+  default_prompt: "Help me read this paper and build my research taste."
